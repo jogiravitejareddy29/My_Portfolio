@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ravi Teja Reddy | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #080b18;
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8,11,24,.95);
+    backdrop-filter: blur(15px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+section {
+    padding: 110px 10%;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: radial-gradient(circle at 80% 30%, #29205d, transparent 38%);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h3 {
+    color: #00e5ff;
+    font-size: 21px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg,#00e5ff,#b45cff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #b8bfd3;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#00c9ff,#8c52ff);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #00c9ff66;
+}
+
+.hero-art {
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00e5ff;
+    box-shadow: 0 0 45px #00e5ff66;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    50% { transform: translateY(-18px); }
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #00e5ff;
+}
+
+.about, .education, .contact {
+    background: #0d1123;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #b8bfd3;
+    line-height: 2;
+}
+
+.skills-grid, .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #141a31;
+    border: 1px solid #252e50;
+    border-radius: 18px;
+    padding: 28px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+    box-shadow: 0 10px 35px #00e5ff18;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #b8bfd3;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #b8bfd3;
+    margin: 15px 0 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8992aa;
+    border-top: 1px solid #252e50;
+}
+
+@media(max-width:700px) {
+    header {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 110px 7% 70px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-art {
+        width: 190px;
+        height: 190px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RT.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h3>Hello, I'm</h3>
+        <h1>Ravi Teja <span>Reddy</span></h1>
+        <h3>IT Student | Python Developer</h3>
+
+        <p>
+            I am a passionate Information Technology student
+            interested in Python development, web technologies
+            and building useful software projects.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <img src="profile.webp" class="hero-art" alt="Ravi Teja Profile Photo">
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <p>
+        I am a B.Tech Information Technology student at
+        SVCET College, Chittoor. I enjoy learning programming,
+        developing applications and exploring new technologies.
+        My goal is to become a skilled software developer
+        and create solutions to real-world problems.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="skills-grid">
+        <div class="card">
+            <h3>🐍 Python</h3>
+            <p>Programming and application development.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 HTML & CSS</h3>
+            <p>Building responsive and attractive web pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚙️ Flask</h3>
+            <p>Creating web applications using Python Flask.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Machine Learning</h3>
+            <p>Learning AI and machine learning concepts.</p>
+        </div>
+    </div>
+</section>
+
+<section class="education" id="education">
+    <h2 class="section-title">My <span>Education</span></h2>
+
+    <div class="card">
+        <h3>B.Tech – Information Technology</h3>
+        <p>SVCET College, Chittoor</p>
+        <p>Final-Year Student</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <div class="project-grid">
+        <div class="card">
+            <h3>💻 System Monitoring With AI</h3>
+            <p>
+                A Flask-based system monitoring dashboard
+                displaying CPU, RAM, disk, network usage,
+                process information and PDF reports.
+            </p>
+            <br>
+            <a class="btn"
+               href="https://system-monitoring-with-ai.onrender.com"
+               target="_blank">Live Demo</a>
+
+            <a class="btn"
+               href="https://github.com/jogiravitejareddy29/System_Monitoring_With_AI-"
+               target="_blank">GitHub</a>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <p>Interested in working together or discussing opportunities?</p>
+
+    <a class="btn"
+       href="https://github.com/jogiravitejareddy29/System_Monitoring_With_AI-"
+       target="_blank">GitHub Profile</a>
+
+    <p>Add your email and LinkedIn profile here.</p>
+</section>
+
+<footer>
+    © 2026 Ravi Teja Reddy | Developer Portfolio
+</footer>
+
+</body>
+</html>
